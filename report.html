@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The EU AI Act: Rules for Financial Services</title>
+<style>
+  :root{
+    --ink:#1A222E; --muted:#5A6678; --faint:#8A96A6;
+    --accent:#0E7C66; --accent-soft:#E7F1EE; --line:#E2E7E5;
+    --paper:#FCFDFC; --band:#F1F5F4;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-family:var(--serif);font-size:38px;line-height:1.12;letter-spacing:-.01em;margin:.35em 0 .2em;text-wrap:balance}
+  .lede{font-family:var(--serif);font-size:18px;font-style:italic;color:var(--muted);margin:0 0 26px}
+  .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:38px}
+  .meta div{background:var(--band);padding:11px 14px}
+  .meta .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .meta .v{font-size:13px;color:var(--ink);margin-top:3px}
+  h2{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:.02em;margin:38px 0 12px;padding-bottom:7px;border-bottom:2px solid var(--accent);display:inline-block}
+  p{margin:0 0 14px}
+  .summary{font-size:16px}
+  table{width:100%;border-collapse:collapse;margin:6px 0 8px;font-size:13.5px}
+  th{background:var(--accent);color:#fff;text-align:left;padding:9px 11px;font-size:12px;letter-spacing:.02em}
+  td{border:1px solid var(--line);padding:9px 11px;vertical-align:top}
+  td .area{font-weight:700}
+  td .tier{font-family:var(--mono);font-size:11px;color:var(--accent);font-weight:600}
+  ul{margin:6px 0 14px;padding-left:20px}
+  li{margin:5px 0}
+  .flag-caveat{color:#8A6A12}
+  .flag-reject{color:#B0463E}
+  .callout{background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:12px 16px;margin:12px 0;font-size:13.5px}
+  .timeline{list-style:none;padding:0;margin:8px 0}
+  .timeline li{display:flex;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .timeline .date{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:600;flex:0 0 92px}
+  .provisional{color:var(--faint);font-style:italic}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:var(--faint);font-size:12px}
+  .pill{display:inline-block;font-family:var(--mono);font-size:11px;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:5px;margin-right:6px}
+  a{color:var(--accent)}
+  .tablescroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="eyebrow">Regulatory Research Briefing</span>
+  <h1>The EU AI Act: Rules for Financial Services</h1>
+  <p class="lede">Which financial use cases are high-risk, what firms must do, and when the obligations bite.</p>
+
+  <div class="meta">
+    <div><div class="k">Date</div><div class="v">2 July 2026</div></div>
+    <div><div class="k">Prepared via</div><div class="v">Researcher → Business Analyst → Writer</div></div>
+    <div><div class="k">Status</div><div class="v">Validated · 9 / 10 cleared</div></div>
+  </div>
+
+  <h2>Executive Summary</h2>
+  <p class="summary">The EU AI Act (Regulation 2024/1689, in force since 1 August 2024) treats two financial-services use cases as high-risk under Annex III: credit scoring and creditworthiness evaluation of natural persons — point 5(b), with fraud-detection carved out — and insurance risk assessment and pricing — point 5(c), but only for life and health insurance. Providers and deployers must meet the Chapter III obligations — risk management, data governance, technical documentation, human oversight, accuracy and a quality-management system — and pass conformity assessment before market placement, though financial institutions may satisfy the quality-management duty through their existing governance under CRD, Solvency II and IDD rather than duplicating it. Supervision is routed through national financial regulators (Art. 74(6)), an approach the European Banking Authority reinforced in November 2025 by finding no significant contradictions with existing EU banking law. The Annex III high-risk obligations were due to apply from 2 August 2026, now provisionally deferred to 2 December 2027 under the proposed “Digital Omnibus”; non-compliance carries penalties of up to €35M or 7% of global turnover.</p>
+
+  <h2>Key Findings</h2>
+  <div class="tablescroll">
+  <table>
+    <thead><tr><th>Area</th><th>Finding</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td><span class="area">Credit scoring</span></td><td>Creditworthiness / credit scoring of natural persons is high-risk (Annex III 5(b)); fraud detection is carved out.</td><td><span class="tier">Primary</span></td></tr>
+      <tr><td><span class="area">Insurance</span></td><td>Risk assessment &amp; pricing is high-risk (Annex III 5(c)) — life &amp; health only; P&amp;C, auto and commercial are out of scope.</td><td><span class="tier">Primary</span></td></tr>
+      <tr><td><span class="area">Core duties</span></td><td>Chapter III: risk mgmt (Art. 9), data governance (Art. 10), documentation (Art. 11), human oversight (Art. 14), accuracy/security (Art. 15), QMS (Art. 17), conformity assessment (Art. 43).</td><td><span class="tier">Primary</span></td></tr>
+      <tr><td><span class="area">Integration</span></td><td>Firms may meet the Art. 17 QMS duty via existing governance under CRD, Solvency II and IDD — integration, not duplication.</td><td><span class="tier">Secondary</span></td></tr>
+      <tr><td><span class="area">Supervision</span></td><td>Market surveillance runs through national financial regulators (Art. 74(6)), not a separate AI authority.</td><td><span class="tier">Primary</span></td></tr>
+      <tr><td><span class="area">EBA view</span></td><td>EBA (Nov 2025) found no significant contradictions between the AI Act and existing EU banking/payments law.</td><td><span class="tier">Primary</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Validation Notes</h2>
+  <p><span class="pill">PASS</span> 7 approved · 2 caveated · 1 rejected by the Business Analyst before drafting.</p>
+  <div class="callout flag-caveat"><b>Caveat</b> — The 2 Dec 2027 deferral (“Digital Omnibus”) is a provisional political agreement, not yet enacted law; treat it as proposed.</div>
+  <div class="callout flag-caveat"><b>Caveat</b> — Annex III 5(c) is limited to life and health insurance; do not generalise to all insurance lines.</div>
+  <div class="callout flag-reject"><b>Rejected</b> — The scope of the fraud-detection carve-out under other law rested on a secondary source with no primary text; excluded from the summary.</div>
+
+  <h2>Compliance Timeline</h2>
+  <ul class="timeline">
+    <li><span class="date">1 Aug 2024</span><span>Regulation enters into force.</span></li>
+    <li><span class="date">2 Feb 2025</span><span>Prohibited-practice rules apply.</span></li>
+    <li><span class="date">2 Aug 2025</span><span>General-purpose AI (GPAI) rules apply.</span></li>
+    <li><span class="date">2 Aug 2026</span><span>Annex III high-risk obligations — original date.</span></li>
+    <li><span class="date">2 Dec 2027</span><span class="provisional">Proposed deferral of Annex III high-risk obligations (provisional).</span></li>
+  </ul>
+
+  <h2>Penalties (Art. 99)</h2>
+  <ul>
+    <li>Prohibited practices: up to <b>€35M or 7%</b> of global annual turnover.</li>
+    <li>High-risk non-compliance: up to <b>€15M or 3%</b> of turnover.</li>
+    <li>Misleading information to authorities: up to <b>€7.5M or 1%</b> of turnover.</li>
+  </ul>
+
+  <h2>Sources</h2>
+  <ul>
+    <li>Regulation (EU) 2024/1689 — Annex III, Articles 9–17, 43, 74, 99 (<a href="https://artificialintelligenceact.eu/">artificialintelligenceact.eu</a>).</li>
+    <li>European Commission AI Act Service Desk — Annex III and implementation timeline.</li>
+    <li>European Banking Authority — AI Act implications for the EU banking sector (Nov 2025).</li>
+    <li>Legal analyses: Hogan Lovells; Squire Patton Boggs; Gibson Dunn (Digital Omnibus).</li>
+  </ul>
+
+  <footer>
+    Generated by a multi-agent Claude Code pipeline (Researcher → Business Analyst → Writer). Facts were validated against primary sources before drafting and provisional items flagged. Verify provisional legislative changes against the Official Journal before relying on them.
+  </footer>
+</main>
+</body>
+</html>

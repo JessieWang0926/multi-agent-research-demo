@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Agent Research Pipeline</title>
+<style>
+  :root{
+    --ground:#0B0F17; --panel:#121A26; --raised:#18222F; --border:#263143; --soft:#1D2735;
+    --text:#DCE4F0; --muted:#8493A9; --faint:#566178; --flow:#58C7DE; --done:#45C08A;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 520px at 50% -12%,rgba(88,199,222,.10),transparent 60%),var(--ground);
+    color:var(--text);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1000px;margin:0 auto;padding:64px 22px 60px}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--flow)}
+  h1{font-size:clamp(30px,5vw,46px);font-weight:680;letter-spacing:-.02em;margin:14px 0 12px;text-wrap:balance;line-height:1.08}
+  .lede{color:var(--muted);font-size:17px;max-width:60ch;margin:0}
+  .flowline{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:30px 0 44px;font-family:var(--mono);font-size:12.5px}
+  .node{padding:7px 13px;border:1px solid var(--border);border-radius:8px;background:var(--panel);color:var(--text)}
+  .node .n{color:var(--faint)}
+  .arrow{color:var(--flow)}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{display:flex;flex-direction:column;gap:12px;padding:26px;border:1px solid var(--soft);border-radius:16px;
+    background:linear-gradient(180deg,var(--raised),var(--panel));text-decoration:none;color:inherit;
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-3px);border-color:rgba(88,199,222,.5);box-shadow:0 22px 50px -26px rgba(88,199,222,.5)}
+  .card:focus-visible{outline:2px solid var(--flow);outline-offset:3px}
+  .card .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--flow)}
+  .card h2{margin:0;font-size:21px;font-weight:640;letter-spacing:-.01em}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .card .go{margin-top:auto;font-family:var(--mono);font-size:13px;color:var(--text)}
+  .card .go::after{content:" →";color:var(--flow)}
+  footer{margin-top:46px;padding-top:20px;border-top:1px solid var(--soft);color:var(--faint);font-size:12.5px}
+  footer .k{font-family:var(--mono);color:var(--muted)}
+  @media(max-width:680px){.cards{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="eyebrow">Claude Code · Multi-Agent System</span>
+  <h1>Research, validated — then written.</h1>
+  <p class="lede">A quality-gated pipeline of specialist agents. The Researcher gathers facts, the Business
+    Analyst verifies every source, and the Writer composes the final report — each running in its own context,
+    coordinated automatically.</p>
+
+  <div class="flowline">
+    <span class="node"><span class="n">01</span> Researcher</span>
+    <span class="arrow">→</span>
+    <span class="node"><span class="n">02</span> Business Analyst</span>
+    <span class="arrow">→</span>
+    <span class="node"><span class="n">03</span> Writer</span>
+    <span class="arrow">→</span>
+    <span class="node"><span class="n">04</span> Publisher</span>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="report.html">
+      <span class="tag">Deliverable</span>
+      <h2>The Report</h2>
+      <p>EU AI Act — rules for financial services. The validated, written output of the pipeline, as a readable web report.</p>
+      <span class="go">Read the report</span>
+    </a>
+    <a class="card" href="demo.html">
+      <span class="tag">Interactive</span>
+      <h2>Live Pipeline Demo</h2>
+      <p>Watch the three agents work in real time — status, current task, and every hand-off between them.</p>
+      <span class="go">Run the demo</span>
+    </a>
+  </div>
+
+  <footer>
+    Built with a <span class="k">Claude Code</span> multi-agent pipeline ·
+    <span class="k">researcher → business-analyst → writer → notion-publisher</span>
+  </footer>
+</div>
+</body>
+</html>
